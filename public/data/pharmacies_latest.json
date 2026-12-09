@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T17:33:00.305Z",
-  "expiresAt": "2026-12-09T19:33:00.305Z",
+  "generatedAt": "2026-12-09T19:51:06.635Z",
+  "expiresAt": "2026-12-10T21:51:06.635Z",
   "source": {
     "duty": "free_public_city_pages_daily_scrape",
     "normal": "public/data/normal_pharmacies_seed.json"
   },
   "notice": "Nöbetçi eczane verisi kamuya açık il sayfalarından günde bir kez derlenir. Koordinat bulunmayan kayıtlar il merkezi koordinatı ile işaretlenir.",
   "totals": {
-    "duty": 0,
+    "duty": 13,
     "normal": 0,
-    "all": 0,
+    "all": 13,
     "cities": 81,
-    "cityErrors": 81
+    "cityErrors": 79
   },
   "errors": [
     {
@@ -97,7 +97,7 @@
     {
       "city": "Çanakkale",
       "sourceUrl": "https://canakkale.eczaneleri.net/",
-      "error": "https://canakkale.eczaneleri.net/ -> HTTP 403 | http://canakkale.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://canakkale.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://canakkale.eczaneleri.net/ -> No pharmacies parsed"
+      "error": "https://canakkale.eczaneleri.net/ -> HTTP 403 | http://canakkale.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://canakkale.eczaneleri.net/ -> HTTP 503 | https://r.jina.ai/http://r.jina.ai/http://http://canakkale.eczaneleri.net/ -> No pharmacies parsed"
     },
     {
       "city": "Çankırı",
@@ -208,11 +208,6 @@
       "city": "Kırklareli",
       "sourceUrl": "https://kirklareli.eczaneleri.net/",
       "error": "https://kirklareli.eczaneleri.net/ -> HTTP 403 | http://kirklareli.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://kirklareli.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://kirklareli.eczaneleri.net/ -> No pharmacies parsed"
-    },
-    {
-      "city": "Kırşehir",
-      "sourceUrl": "https://kirsehir.eczaneleri.net/",
-      "error": "https://kirsehir.eczaneleri.net/ -> HTTP 403 | http://kirsehir.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://kirsehir.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://kirsehir.eczaneleri.net/ -> No pharmacies parsed"
     },
     {
       "city": "Kocaeli",
@@ -360,11 +355,6 @@
       "error": "https://bayburt.eczaneleri.net/ -> HTTP 403 | http://bayburt.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://bayburt.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://bayburt.eczaneleri.net/ -> No pharmacies parsed"
     },
     {
-      "city": "Karaman",
-      "sourceUrl": "https://karaman.eczaneleri.net/",
-      "error": "https://karaman.eczaneleri.net/ -> HTTP 403 | http://karaman.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://karaman.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://karaman.eczaneleri.net/ -> No pharmacies parsed"
-    },
-    {
       "city": "Kırıkkale",
       "sourceUrl": "https://kirikkale.eczaneleri.net/",
       "error": "https://kirikkale.eczaneleri.net/ -> HTTP 403 | http://kirikkale.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://kirikkale.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://kirikkale.eczaneleri.net/ -> No pharmacies parsed"
@@ -420,5 +410,201 @@
       "error": "https://duzce.eczaneleri.net/ -> HTTP 403 | http://duzce.eczaneleri.net/ -> HTTP 403 | https://r.jina.ai/http://r.jina.ai/http://https://duzce.eczaneleri.net/ -> No pharmacies parsed | https://r.jina.ai/http://r.jina.ai/http://http://duzce.eczaneleri.net/ -> No pharmacies parsed"
     }
   ],
-  "pharmacies": []
+  "pharmacies": [
+    {
+      "id": "free-kirsehir-1",
+      "name": "### Özgür Eczanesi 0",
+      "address": "* Kırşehir - [Merkez](https://kirsehir.eczaneleri.net/merkez-nobetci-eczaneleri \"Merkez Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Kırşehir",
+      "district": "*",
+      "latitude": 39.1425,
+      "longitude": 34.1709,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://kirsehir.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-kirsehir-2",
+      "name": "### Defne Eczanesi 0",
+      "address": "* Kırşehir - [Kaman](https://kirsehir.eczaneleri.net/kaman-nobetci-eczaneleri \"Kaman Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Kırşehir",
+      "district": "*",
+      "latitude": 39.1425,
+      "longitude": 34.1709,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://kirsehir.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-kirsehir-3",
+      "name": "### Şifa Eczanesi 0",
+      "address": "* Kırşehir - [Mucur](https://kirsehir.eczaneleri.net/mucur-nobetci-eczaneleri \"Mucur Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Kırşehir",
+      "district": "*",
+      "latitude": 39.1425,
+      "longitude": 34.1709,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://kirsehir.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-kirsehir-4",
+      "name": "### Nazar Eczanesi 0",
+      "address": "* Kırşehir - [Boztepe](https://kirsehir.eczaneleri.net/boztepe-nobetci-eczaneleri \"Boztepe Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Kırşehir",
+      "district": "*",
+      "latitude": 39.1425,
+      "longitude": 34.1709,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://kirsehir.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-kirsehir-5",
+      "name": "## Kolay ve Pratik Kırşehir Eczane Bul",
+      "address": "Kırşehir eczane bul seçeneği ile şehrinizdeki en yakın nöbetçi eczaneyi rahatlıkla bulabileceksiniz. Genel olarak nöbetçi eczaneler mesai saatlerinin dışında kalan saatlerde hizmet vermektedir. Ancak bazı eczaneler bu süreyi daha kısa tutabilir. Bu türden durumlar ile karşı karşıya kalmamak için Kırşehir nöbetçi eczane bul seçeneği sonrasında bulunan eczaneyi arayarak da teyit alabilirsiniz.",
+      "phone": "",
+      "city": "Kırşehir",
+      "district": "için",
+      "latitude": 39.1425,
+      "longitude": 34.1709,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://kirsehir.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-1",
+      "name": "### Sıla Eczanesi 0",
+      "address": "* Karaman - [Ayrancı](https://karaman.eczaneleri.net/ayranci-nobetci-eczaneleri \"Ayrancı Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-2",
+      "name": "### Kasaba Eczanesi 0",
+      "address": "* Karaman - [Kazımkarabekir](https://karaman.eczaneleri.net/kazimkarabekir-nobetci-eczaneleri \"Kazımkarabekir Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-3",
+      "name": "### Kiraz Eczanesi 0",
+      "address": "* Karaman - [Başyayla](https://karaman.eczaneleri.net/basyayla-nobetci-eczaneleri \"Başyayla Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-4",
+      "name": "### Talay Eczanesi 0",
+      "address": "* Karaman - [Sarıveliler](https://karaman.eczaneleri.net/sariveliler-nobetci-eczaneleri \"Sarıveliler Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-5",
+      "name": "### Çilingir Eczanesi 0",
+      "address": "* Karaman - [Ermenek](https://karaman.eczaneleri.net/ermenek-nobetci-eczaneleri \"Ermenek Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-6",
+      "name": "### Eke Eczanesi 0",
+      "address": "* Karaman - [Merkez](https://karaman.eczaneleri.net/merkez-nobetci-eczaneleri \"Merkez Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-7",
+      "name": "### Irem Eczanesi 0",
+      "address": "* Karaman - [Merkez](https://karaman.eczaneleri.net/merkez-nobetci-eczaneleri \"Merkez Nöbetçi Eczaneleri\")",
+      "phone": "",
+      "city": "Karaman",
+      "district": "*",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    },
+    {
+      "id": "free-karaman-8",
+      "name": "## Kolay ve Pratik Karaman Eczane Bul",
+      "address": "Karaman eczane bul seçeneği ile şehrinizdeki en yakın nöbetçi eczaneyi rahatlıkla bulabileceksiniz. Genel olarak nöbetçi eczaneler mesai saatlerinin dışında kalan saatlerde hizmet vermektedir. Ancak bazı eczaneler bu süreyi daha kısa tutabilir. Bu türden durumlar ile karşı karşıya kalmamak için Karaman nöbetçi eczane bul seçeneği sonrasında bulunan eczaneyi arayarak da teyit alabilirsiniz.",
+      "phone": "",
+      "city": "Karaman",
+      "district": "için",
+      "latitude": 37.1811,
+      "longitude": 33.215,
+      "isOnDuty": true,
+      "workingHours": "Nöbetçi",
+      "source": "free_public_page",
+      "sourceUrl": "https://karaman.eczaneleri.net/",
+      "coordinateQuality": "city_center_fallback"
+    }
+  ]
 }
